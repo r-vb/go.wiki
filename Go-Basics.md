@@ -15,3 +15,9 @@ Welcome to the Go Lang Programs repository! This wiki provides documentation and
 ```go
 fmt.Println("Hello Ninjas!")
 ```
+
+## Contributing
+If you would like to contribute to this repository, please follow the <span style="color: blue;">contribution guidelines</style>.
+
+## License
+This repository is licensed under the <span style-"color:blue">MIT License</span>.
