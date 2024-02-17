@@ -17,7 +17,7 @@ fmt.Println("Hello Ninjas!")
 ```
 
 ## Contributing
-If you would like to contribute to this repository, please follow the <span style="color: blue;">contribution guidelines</style>.
+If you would like to contribute to this repository, please follow the `contribution guidelines`.
 
 ## License
-This repository is licensed under the <span style-"color:blue">MIT License</span>.
+This repository is licensed under the `MIT License`.
